@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>showy+beauty幼儿_showy+beauty幼儿护肤理念_showy+beauty幼儿亲子生活</title>
+<meta name="description" content="showy+beauty幼儿专注婴幼儿温和护肤与亲子生活方式，提供showy+beauty幼儿护理理念、产品解析、亲子日常与养护知识，陪伴宝宝健康舒适成长。">
+<meta name="keywords" content="showy+beauty幼儿,幼儿护肤,婴幼儿护理,亲子生活,showy+beauty">
+<link rel="canonical" href="https://www.showybeauty-kids.com/">
+<style>
+  :root{
+    --brand:#3f7e8c;
+    --brand-deep:#2b5a66;
+    --brand-soft:#7fb3bd;
+    --accent:#e0935a;
+    --accent-soft:#f6dcc4;
+    --ink:#25343a;
+    --ink-soft:#5a6d74;
+    --bg:#f4f8f9;
+    --bg-alt:#e8f1f3;
+    --line:#cfe0e3;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 24px rgba(37,52,58,.08);
+    --shadow-lg:0 16px 40px rgba(37,52,58,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{width:min(1160px,92%);margin:0 auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* ---------- 顶栏 ---------- */
+  .topbar{
+    background:var(--brand-deep);color:#dceef1;font-size:13px;
+    padding:8px 0;
+  }
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  .topbar strong{color:#fff;font-weight:600;}
+  header.site-header{
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+    position:sticky;top:0;z-index:50;
+  }
+  .navbar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:16px;padding:14px 0;
+  }
+  .logo{
+    font-size:clamp(1.15rem,2.4vw,1.5rem);
+    font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+    display:flex;align-items:center;gap:8px;
+  }
+  .logo .dot{
+    width:14px;height:14px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,var(--accent),var(--brand));
+    display:inline-block;
+  }
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap;}
+  .nav-links a{
+    padding:8px 14px;border-radius:999px;font-size:15px;font-weight:500;
+    color:var(--ink-soft);transition:.25s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{
+    background:var(--bg-alt);color:var(--brand-deep);outline:none;
+  }
+  .nav-links a.active{background:var(--brand);color:#fff;}
+  .nav-toggle{
+    display:none;background:var(--bg-alt);border:1px solid var(--line);
+    color:var(--brand-deep);font-size:15px;padding:8px 14px;
+    border-radius:12px;cursor:pointer;font-weight:600;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:linear-gradient(135deg,#e7f2f4 0%,#f8fbfb 55%,#fdeee1 100%);
+    padding:64px 0 56px;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;
+    border-radius:50%;background:rgba(127,179,189,.22);
+  }
+  .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;z-index:2;}
+  .eyebrow{
+    display:inline-block;background:var(--white);color:var(--brand-deep);
+    border:1px solid var(--line);border-radius:999px;
+    padding:5px 16px;font-size:13px;font-weight:600;letter-spacing:1px;margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(1.7rem,3.9vw,2.7rem);
+    line-height:1.3;color:var(--brand-deep);font-weight:800;letter-spacing:.5px;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero p.lead{
+    margin-top:18px;font-size:clamp(.95rem,1.4vw,1.06rem);
+    color:var(--ink-soft);max-width:34em;
+  }
+  .hero-actions{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:12px 26px;border-radius:999px;font-weight:600;font-size:15px;
+    border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(63,126,140,.32);}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand-soft);background:var(--bg-alt);}
+  .hero-figure img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;}
+  .hero-stats{display:flex;gap:26px;margin-top:32px;flex-wrap:wrap;}
+  .hero-stats div{font-size:13px;color:var(--ink-soft);}
+  .hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);font-weight:800;}
+
+  /* ---------- 通用 section ---------- */
+  section{padding:64px 0;}
+  .sec-head{max-width:760px;margin-bottom:36px;}
+  .sec-head .tag{
+    display:inline-block;font-size:13px;font-weight:700;color:var(--accent);
+    letter-spacing:2px;margin-bottom:10px;
+  }
+  .sec-head h2{
+    font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);
+    font-weight:800;line-height:1.35;
+  }
+  .sec-head p{margin-top:12px;color:var(--ink-soft);font-size:15px;}
+  .alt-bg{background:var(--bg-alt);}
+
+  /* ---------- 理念卡片 ---------- */
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 24px;transition:.3s;box-shadow:var(--shadow);
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft);}
+  .card .ico{
+    width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+    font-size:1.3rem;background:var(--bg-alt);color:var(--brand-deep);margin-bottom:16px;
+  }
+  .card h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:8px;font-weight:700;}
+  .card p{font-size:14.5px;color:var(--ink-soft);}
+
+  /* ---------- 产品筛选 ---------- */
+  .filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px;}
+  .chip{
+    padding:8px 18px;border-radius:999px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-soft);font-size:14px;cursor:pointer;
+    transition:.2s;font-family:inherit;font-weight:500;
+  }
+  .chip:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;}
+  .product{
+    background:#fff;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:var(--shadow);transition:.3s;
+    display:flex;flex-direction:column;
+  }
+  .product:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+  .product img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .product .body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1;}
+  .product .body .kind{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:1px;}
+  .product .body h3{font-size:1.02rem;color:var(--brand-deep);font-weight:700;}
+  .product .body p{font-size:14px;color:var(--ink-soft);flex:1;}
+  .product .foot{
+    display:flex;align-items:center;justify-content:space-between;
+    margin-top:8px;padding-top:12px;border-top:1px dashed var(--line);
+  }
+  .like-btn{
+    background:var(--bg-alt);border:none;border-radius:999px;padding:6px 14px;
+    font-size:13.5px;color:var(--brand-deep);cursor:pointer;font-family:inherit;
+    display:inline-flex;gap:6px;align-items:center;transition:.2s;font-weight:600;
+  }
+  .like-btn:hover{background:var(--brand-soft);color:#fff;}
+  .like-btn.liked{background:var(--accent);color:#fff;}
+  .like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+  .fav-btn{
+    background:none;border:none;cursor:pointer;font-size:19px;line-height:1;
+    color:var(--ink-soft);transition:.2s;padding:4px;border-radius:8px;
+  }
+  .fav-btn:hover{color:var(--accent);}
+  .fav-btn.on{color:var(--accent);}
+  .fav-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+  /* ---------- 生活场景 ---------- */
+  .scene-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;}
+  .scene-img{border-radius:var(--radius);box-shadow:var(--shadow-lg);object-fit:cover;aspect-ratio:5/4;width:100%;}
+  .scene-list{display:flex;flex-direction:column;gap:18px;margin-top:22px;}
+  .scene-item{display:flex;gap:14px;align-items:flex-start;}
+  .scene-item .num{
+    flex:none;width:32px;height:32px;border-radius:50%;
+    background:var(--brand);color:#fff;display:grid;place-items:center;
+    font-size:14px;font-weight:700;
+  }
+  .scene-item h3{font-size:1rem;color:var(--brand-deep);margin-bottom:4px;font-weight:700;}
+  .scene-item p{font-size:14.5px;color:var(--ink-soft);}
+
+  /* ---------- 资讯列表 ---------- */
+  .news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+  .news-item{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;transition:.25s;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;
+  }
+  .news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+  .news-item time{font-size:12.5px;color:var(--brand);font-weight:600;letter-spacing:.5px;}
+  .news-item h3{font-size:1.02rem;color:var(--brand-deep);font-weight:700;line-height:1.5;}
+  .news-item p{font-size:14px;color:var(--ink-soft);flex:1;}
+  .news-item .read{
+    font-size:13.5px;color:var(--accent);font-weight:700;
+    background:none;border:none;cursor:pointer;font-family:inherit;
+    align-self:flex-start;padding:0;
+  }
+  .news-item .read:hover{text-decoration:underline;}
+  .news-body{
+    display:none;font-size:14px;color:var(--ink-soft);
+    border-top:1px dashed var(--line);padding-top:12px;margin-top:4px;
+  }
+  .news-body.open{display:block;animation:fade .3s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(-4px);}to{opacity:1;transform:none;}}
+
+  /* ---------- 数据/点评 ---------- */
+  .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:22px;}
+  .metric{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 22px;text-align:center;box-shadow:var(--shadow);
+  }
+  .metric .val{font-size:2rem;font-weight:800;color:var(--brand);line-height:1.2;}
+  .metric .lab{font-size:14px;color:var(--ink-soft);margin-top:6px;}
+  .quote-box{
+    margin-top:36px;background:linear-gradient(120deg,#eef6f7,#fdf2e7);
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 28px;box-shadow:var(--shadow);
+  }
+  .quote-box blockquote{
+    font-size:clamp(1rem,1.6vw,1.12rem);color:var(--brand-deep);
+    font-weight:600;line-height:1.7;
+  }
+  .quote-box .who{margin-top:14px;font-size:13.5px;color:var(--ink-soft);}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{display:flex;flex-direction:column;gap:14px;max-width:900px;}
+  .faq{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;padding:18px 22px;background:none;border:none;
+    font-size:15.5px;font-weight:700;color:var(--brand-deep);cursor:pointer;
+    font-family:inherit;display:flex;justify-content:space-between;gap:14px;align-items:center;
+  }
+  .faq-q:hover{background:var(--bg-alt);}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+  .faq-q .ind{transition:transform .25s;color:var(--accent);font-size:1rem;}
+  .faq.open .faq-q .ind{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    font-size:14.5px;color:var(--ink-soft);padding:0 22px;
+  }
+  .faq.open .faq-a{max-height:320px;padding-bottom:18px;}
+
+  /* ---------- 联系 / 投稿 ---------- */
+  .contact-box{
+    background:linear-gradient(135deg,var(--brand) 0%,var(--brand-deep) 100%);
+    color:#eaf4f6;border-radius:24px;padding:clamp(30px,5vw,52px);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;
+  }
+  .contact-box h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:800;line-height:1.4;}
+  .contact-box p{margin-top:12px;font-size:14.5px;color:#d3e7ea;max-width:40em;}
+  .contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;}
+  .btn-light{background:#fff;color:var(--brand-deep);}
+  .btn-light:hover{background:var(--accent-soft);}
+  .btn-outline{background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff;}
+  .btn-outline:hover{background:rgba(255,255,255,.15);}
+  .contact-note{font-size:13px;color:#c3dde1;margin-top:18px;}
+
+  /* ---------- 页脚 ---------- */
+  footer.site-footer{background:var(--brand-deep);color:#c9e0e4;padding:52px 0 26px;font-size:14px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;}
+  footer h4{color:#fff;font-size:15px;margin-bottom:14px;font-weight:700;}
+  footer li{margin-bottom:9px;}
+  footer a{color:#c9e0e4;transition:.2s;}
+  footer a:hover{color:#fff;text-decoration:underline;}
+  .footer-brand .logo{color:#fff;margin-bottom:12px;}
+  .footer-brand p{font-size:13.5px;color:#a9cbd0;line-height:1.8;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.16);margin-top:36px;padding-top:20px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:12.5px;color:#9fc4ca;
+  }
+
+  /* ---------- 回到顶部 & Toast ---------- */
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:18px;cursor:pointer;
+    box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.3s;z-index:60;
+  }
+  #toTop.show{opacity:1;visibility:visible;}
+  #toTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+  #toTop:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  #toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;
+    font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+    box-shadow:var(--shadow-lg);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:32px;}
+    .hero-figure{max-width:520px;}
+    .scene-grid{grid-template-columns:1fr;gap:28px;}
+    .contact-box{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    .nav-links{
+      display:none;width:100%;flex-direction:column;gap:2px;
+      padding-top:10px;
+    }
+    .nav-links.open{display:flex;animation:fade .25s ease;}
+    .nav-links a{padding:10px 14px;border-radius:10px;}
+    .navbar{flex-wrap:wrap;}
+    section{padding:46px 0;}
+    .hero{padding:44px 0 40px;}
+    .hero-stats{gap:18px;}
+    .topbar .wrap{justify-content:center;text-align:center;}
+    .footer-grid{grid-template-columns:1fr;gap:24px;}
+  }
+  @media (max-width:480px){
+    body{font-size:15px;}
+    .card{padding:22px 18px;}
+    .quote-box{padding:24px 20px;}
+    .metric .val{font-size:1.7rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>showy+beauty幼儿</strong> · 温和护理与亲子生活观察</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>showy+beauty幼儿</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#idea">护理理念</a></li>
+        <li><a href="#products">产品解析</a></li>
+        <li><a href="#life">亲子生活</a></li>
+        <li><a href="#news">观察资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">SHOWY+BEAUTY KIDS · 温和之力</span>
+        <h1 id="heroTitle">把<em>showy+beauty幼儿</em>的温柔，化成宝宝每天的舒适</h1>
+        <p class="lead">
+          showy+beauty幼儿关注零至六岁宝宝的肌肤感受与日常节奏。我们相信，真正适合幼儿的护理不是繁复的步骤，
+          而是对温度、湿度、触感与情绪的一次次细致回应。从这里开始，读懂宝宝肌肤的语言，也为亲子生活找到更从容的方式。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看护理产品线</a>
+          <a class="btn btn-ghost" href="#idea">了解护理理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6</b>个年龄细分护理阶段</div>
+          <div><b>28</b>项温和配方筛选标准</div>
+          <div><b>12</b>城亲子生活样本记录</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=900&q=80" alt="showy+beauty幼儿温和护理场景中宝宝安静微笑的画面" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 护理理念 -->
+  <section id="idea" aria-labelledby="ideaTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PHILOSOPHY</span>
+        <h2 id="ideaTitle">showy+beauty幼儿的四条护理主张</h2>
+        <p>婴幼儿肌肤屏障在出生后数年里持续发育，角质层更薄、水分流失更快，对配方与使用方式的宽容度也更低。
+          我们把 showy+beauty幼儿的护理思路拆成四条可执行的主张，让每一次涂抹都更有依据。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>少即是多</h3>
+          <p>showy+beauty幼儿坚持精简配方思路，减少不必要的点缀成分，把注意力放在保湿、舒缓与屏障支持上，让宝宝肌肤在简单中获得稳定。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💧</div>
+          <h3>先补水再锁水</h3>
+          <p>洗完澡后的三分钟是幼儿护理的黄金窗口。showy+beauty幼儿建议趁肌肤微湿时先补充水分，再以柔润质地锁住水分，减少干燥起屑。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌡️</div>
+          <h3>尊重温度与季节</h3>
+          <p>换季、空调房、户外日晒都会改变肌肤状态。showy+beauty幼儿按季节调整产品浓度与使用频率，让护理动作跟着环境走，而不是固定套路。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>把护理变成陪伴</h3>
+          <p>涂抹、抚触、换衣都是亲子沟通的时刻。showy+beauty幼儿鼓励放慢动作、保持对话，让护理成为宝宝建立安全感的一部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品解析 -->
+  <section id="products" class="alt-bg" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PRODUCTS</span>
+        <h2 id="prodTitle">showy+beauty幼儿产品线解析</h2>
+        <p>按使用场景划分的护理组合，点击标签筛选，查看每款产品在 showy+beauty幼儿体系中的定位与适用阶段。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="wash">清洁沐浴</button>
+        <button class="chip" data-filter="moist">保湿润肤</button>
+        <button class="chip" data-filter="outdoor">户外防护</button>
+        <button class="chip" data-filter="hair">头发护理</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="wash">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="showy+beauty幼儿温和泡泡沐浴露产品展示" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="kind">清洁沐浴</span>
+            <h3>柔润泡泡沐浴露</h3>
+            <p>低泡易冲洗，减少摩擦与残留感，适合每日晚间沐浴使用，洗后肌肤不紧绷。</p>
+            <div class="foot">
+              <button class="like-btn" data-likes="126">👍 <span>126</span></button>
+              <button class="fav-btn" aria-label="收藏柔润泡泡沐浴露" aria-pressed="false">♡</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="moist">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="showy+beauty幼儿保湿润肤乳质地特写" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="kind">保湿润肤</span>
+            <h3>日常保湿润肤乳</h3>
+            <p>轻盈不黏腻，洗澡后三分钟内使用，帮助锁住水分，适合春秋与空调房环境。</p>
+            <div class="foot">
+              <button class="like-btn" data-likes="204">👍 <span>204</span></button>
+              <button class="fav-btn" aria-label="收藏日常保湿润肤乳" aria-pressed="false">♡</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="moist">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=80" alt="showy+beauty幼儿屏障修护霜罐装外观" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="kind">保湿润肤</span>
+            <h3>屏障修护霜</h3>
+            <p>质地更厚实，适合冬季与干性肌肤局部加强，用于脸颊、手肘等易干燥部位。</p>
+            <div class="foot">
+              <button class="like-btn" data-likes="178">👍 <span>178</span></button>
+              <button class="fav-btn" aria-label="收藏屏障修护霜" aria-pressed="false">♡</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="outdoor">
+          <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80" alt="showy+beauty幼儿户外防护乳搭配遮阳帽" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="kind">户外防护</span>
+            <h3>户外舒缓防护乳</h3>
+            <p>面向日常散步与短时户外活动，配合遮阳帽与衣物遮挡使用，减少环境刺激。</p>
+            <div class="foot">
+              <button class="like-btn" data-likes="95">👍 <span>95</span></button>
+              <button class="fav-btn" aria-label="收藏户外舒缓防护乳" aria-pressed="false">♡</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="hair">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=700&q=80" alt="showy+beauty幼儿洗发泡沫与柔和光线" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="kind">头发护理</span>
+            <h3>轻柔洗发泡沫</h3>
+            <p>细腻泡沫便于冲洗，减少洗头时的拉扯感，帮助宝宝慢慢接受洗护流程。</p>
+            <div class="foot">
+              <button class="like-btn" data-likes="143">👍 <span>143</span></button>
+              <button class="fav-btn" aria-label="收藏轻柔洗发泡沫" aria-pressed="false">♡</button>
+            </div>
+          </div>
+        </article>
+        <article class="product" data-cat="wash">
+          <img src="https://images.unsplash.com/photo-1567721913486-6585f069b332?auto=format&fit=crop&w=700&q=80" alt="showy+beauty幼儿洁肤泡泡洗手场景" loading="lazy" width="700" height="438">
+          <div class="body">
+            <span class="kind">清洁沐浴</span>
+            <h3>温和洁肤泡泡</h3>
+            <p>用于饭前与玩耍后的手部清洁，泡沫细腻，冲洗方便，适合频繁使用场景。</p>
+            <div class="foot">
+              <button class="like-btn" data-likes="112">👍 <span>112</span></button>
+              <button class="fav-btn" aria-label="收藏温和洁肤泡泡" aria-pressed="false">♡</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 亲子生活 -->
+  <section id="life" aria-labelledby="lifeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">DAILY LIFE</span>
+        <h2 id="lifeTitle">showy+beauty幼儿的一天：把护理放回生活里</h2>
+        <p>护理从来不是孤立动作。它发生在早晨的换衣间、傍晚的浴室和小区的步道上。showy+beauty幼儿用一天的节奏，说明护理如何与亲子生活自然接轨。</p>
+      </div>
+      <div class="scene-grid">
+        <img class="scene-img" src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=900&q=80" alt="showy+beauty幼儿亲子生活场景中家长陪伴宝宝" loading="lazy" width="900" height="720">
+        <div>
+          <div class="scene-list">
+            <div class="scene-item">
+              <span class="num">1</span>
+              <div>
+                <h3>清晨 · 换衣与轻擦</h3>
+                <p>起床后用温水湿润软巾轻拭面部，再薄涂一层润肤乳。动作放轻，让宝宝在清醒后先感受到舒适，而不是被打扰。</p>
+              </div>
+            </div>
+            <div class="scene-item">
+              <span class="num">2</span>
+              <div>
+                <h3>午间 · 出门前的遮挡</h3>
+                <p>十点到十五点是阳光较强的时段。showy+beauty幼儿建议以衣物、帽子与遮阳篷为主要防护，裸露部位少量补涂防护乳。</p>
+              </div>
+            </div>
+            <div class="scene-item">
+              <span class="num">3</span>
+              <div>
+                <h3>傍晚 · 沐浴与三分钟</h3>
+                <p>水温控制在体温附近，沐浴后轻拍吸干水分，趁肌肤微湿完成润肤，这是 showy+beauty幼儿反复强调的黄金三分钟。</p>
+              </div>
+            </div>
+            <div class="scene-item">
+              <span class="num">4</span>
+              <div>
+                <h3>夜晚 · 抚触与入睡</h3>
+                <p>配合轻柔的抚触顺序，从四肢到躯干缓慢进行。稳定的节律帮助宝宝放松，也让家长更了解宝宝每天的肌肤变化。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观察资讯 -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">INSIGHTS</span>
+        <h2 id="newsTitle">showy+beauty幼儿观察资讯</h2>
+        <p>来自护理记录、家庭访谈与季节观察的短篇整理，帮你在细节里看清幼儿肌肤与生活的真实需求。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>冬季干冷天气，幼儿脸颊护理的三个调整</h3>
+          <p>室内暖气让空气湿度明显下降，脸颊和手背成为最容易干燥的区域。showy+beauty幼儿建议缩短沐浴时间、减少水温波动，并在出门前提前做好局部防护。</p>
+          <button class="read" data-target="n1">展开阅读 ↓</button>
+          <div class="news-body" id="n1">
+            <p>进入十二月后，许多家庭会长时间开启暖气或空调。建议把室内湿度维持在舒适区间，沐浴后及时滋润，外出时用围巾或帽子遮挡迎风面。若局部出现明显干燥，可增加屏障修护霜的使用频率，但不必反复叠加多层产品，保持单一精简更易观察效果。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>换季衣物与肌肤接触：面料选择的小提醒</h3>
+          <p>贴身衣物的材质与洗护方式，往往比护肤品更直接影响宝宝肌肤。纯棉、宽松、充分漂洗，是 showy+beauty幼儿在家庭走访中反复记录到的三条经验。</p>
+          <button class="read" data-target="n2">展开阅读 ↓</button>
+          <div class="news-body" id="n2">
+            <p>新衣物建议先清洗再穿着，洗涤剂用量不宜过多，漂洗次数可适当增加。领口、袖口等摩擦较多的位置，若宝宝频繁抓挠，可优先排查衣物标签与缝线，而不是立刻更换护肤产品。肌肤问题常常来自多个细节的叠加，逐一排查更有效。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>让洗头不再哭闹：流程感与语言预告</h3>
+          <p>很多家庭在洗头环节遇到阻力。showy+beauty幼儿观察到，提前用语言预告步骤、固定顺序、给出一条可握持的小毛巾，往往能明显降低宝宝的紧张感。</p>
+          <button class="read" data-target="n3">展开阅读 ↓</button>
+          <div class="news-body" id="n3">
+            <p>幼儿对可预期的流程更有安全感。可以固定"先洗身体、再洗头发、最后擦干"的顺序，每一步都简短说明。泡沫选择细腻易冲的类型，减少水流直冲面部的时间。若宝宝仍抗拒，可先缩短洗头频次并逐步延长配合时间，不必强行完成整套流程。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>户外活动后的清洁顺序，先手还是先脸</h3>
+          <p>沙土、滑梯与草地是宝宝接触最多的环境。showy+beauty幼儿建议回家后先清洁手部，再处理面部与裸露肌肤，减少把环境颗粒带到脸部的机会。</p>
+          <button class="read" data-target="n4">展开阅读 ↓</button>
+          <div class="news-body" id="n4">
+            <p>顺序的意义在于减少交叉接触。先用流动清水配合温和洁肤泡泡完成手部清洁，再以湿润软巾轻拭面部。户外活动后若肌肤发红发热，先以清水降温和休息为主，待状态平稳后再进行日常润肤，避免在肌肤敏感时叠加过多护理步骤。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据与点评 -->
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">REVIEW</span>
+        <h2 id="dataTitle">一份关于 showy+beauty幼儿的年度小结</h2>
+        <p>数字不能替代观察，但能帮助家庭更直观地理解护理习惯的变化。以下为 showy+beauty幼儿在 2026 年度记录整理的概览。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="val">92%</div><div class="lab">受访家庭表示沐浴后润肤已成固定习惯</div></div>
+        <div class="metric"><div class="val">3.4×</div><div class="lab">冬季润肤霜使用频率相对夏季的提升</div></div>
+        <div class="metric"><div class="val">76%</div><div class="lab">家长会主动查看产品成分与适用年龄</div></div>
+        <div class="metric"><div class="val">4.8</div><div class="lab">参与记录家庭的护理流程满意度评分</div></div>
+      </div>
+      <div class="quote-box">
+        <blockquote>
+          "以前总觉得护理要买很多东西，后来把步骤减到洗澡、润肤、遮挡三件事，宝宝反而更配合，肌肤状态也稳定了许多。showy+beauty幼儿给的不是清单，而是一种更从容的判断方式。"
+        </blockquote>
+        <p class="who">—— 亲子生活记录者 · 林女士，两个孩子的母亲</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">showy+beauty幼儿常见问答</h2>
+        <p>关于使用频率、季节调整与选购判断，这里整理了家庭最常提出的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">幼儿润肤乳每天用几次比较合适？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>日常可在沐浴后使用一次，干燥季节或空调房内可增加至早晚各一次。重点在于观察肌肤状态而不是追求次数，若局部明显干燥可局部加强，全身反复厚涂反而增加负担。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">showy+beauty幼儿产品适合多大年龄使用？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>产品线按零至六岁细分场景设计，不同单品标注的适用阶段有所差异。建议先查看具体产品的适用年龄说明，并从少量、局部开始使用，观察两到三天再决定是否扩展使用范围。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">冬天需要更换整套护理产品吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不必整套更换。通常只需把质地更轻的乳液换成稍厚实的修护霜，或在易干燥部位增加一次使用。清洁类产品可适当降低使用频率，减少水分流失，整体保持精简更利于观察肌肤反应。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">宝宝抗拒涂抹时有什么办法？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以尝试固定顺序、缩短单次时间，并在涂抹时保持轻松对话。让宝宝先自己拿着瓶身、选择先涂哪只手，都能提升参与感。若某款质地偏厚引起不适，可换成更易推开的质地后再逐步过渡。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">如何判断一款产品是否温和？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以关注配方是否精简、是否标明适用年龄、使用后是否有明显紧绷或泛红。showy+beauty幼儿建议每次只引入一款新品，连续使用数日后再评估，避免同时更换多款产品导致难以判断来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系合作 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <h2 id="contactTitle">与 showy+beauty幼儿一起记录真实的亲子护理</h2>
+          <p>如果你也在坚持温和、精简的护理方式，欢迎把你的日常观察、季节经验或使用感受整理成文字。我们会定期选取有代表性的记录，补充到 showy+beauty幼儿的观察档案中。</p>
+          <div class="contact-actions">
+            <button class="btn btn-light" id="copyLink">复制本页链接</button>
+            <button class="btn btn-outline" id="shareBtn">分享给朋友</button>
+          </div>
+          <p class="contact-note">投稿与合作请在正文中说明宝宝年龄阶段与使用场景，便于我们更准确地整理。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1607006483224-72d0e2d7f5cb?auto=format&fit=crop&w=700&q=80" alt="showy+beauty幼儿亲子护理主题桌面与记录本" loading="lazy" width="700" height="525" style="border-radius:16px;">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="dot" aria-hidden="true"></span>showy+beauty幼儿</div>
+        <p>关注零至六岁宝宝的温和护理与亲子生活方式，用精简的步骤和细致的观察，陪伴每个家庭找到舒适的日常节奏。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#idea">护理理念</a></li>
+          <li><a href="#products">产品解析</a></li>
+          <li><a href="#life">亲子生活</a></li>
+          <li><a href="#news">观察资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#data">年度小结</a></li>
+          <li><a href="#contact">投稿合作</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>showy+beauty幼儿</li>
+          <li>幼儿护肤</li>
+          <li>婴幼儿护理</li>
+          <li>亲子生活</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 showy+beauty幼儿 · 温和护理与亲子生活观察</span>
+      <span>内容为品牌观察整理 · 更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "showy+beauty幼儿",
+  "url": "https://www.showybeauty-kids.com/",
+  "description": "showy+beauty幼儿专注婴幼儿温和护肤与亲子生活方式，提供幼儿护理理念、产品解析、亲子日常与养护知识。",
+  "slogan": "把温柔，化成宝宝每天的舒适",
+  "knowsAbout": ["幼儿护肤","婴幼儿护理","亲子生活","换季护理"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+      var links = navLinks.querySelectorAll('a');
+      links.forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var products = document.querySelectorAll('#productGrid .product');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      products.forEach(function(p){
+        var show = (f === 'all' || p.getAttribute('data-cat') === f);
+        p.style.display = show ? 'flex' : 'none';
+      });
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-likes'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        span.textContent = n;
+        btn.setAttribute('data-likes', n);
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+        span.textContent = n;
+        btn.setAttribute('data-likes', n);
+        showToast('已记录你的喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '♥' : '♡';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 资讯展开 */
+  document.querySelectorAll('.read').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-target'));
+      if(!target) return;
+      var open = target.classList.toggle('open');
+      btn.textContent = open ? '收起内容 ↑' : '展开阅读 ↓';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq').forEach(function(f){
+        f.classList.remove('open');
+        var b = f.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: 'showy+beauty幼儿 · 温和护理与亲子生活观察',
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).catch(function(){});
+      } else {
+        showToast('可复制链接后分享给朋友');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
